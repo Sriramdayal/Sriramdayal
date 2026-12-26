@@ -5,7 +5,6 @@
 **AI Engineer · Computer Vision · NLP · LLM Fine-tuning**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramachandradayalk/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?logo=netlify&logoColor=white)](https://ramachandradayalk.netlify.app/)
 [![GitHub followers](https://img.shields.io/github/followers/Sriramdayal?label=Follow&style=social)](https://github.com/Sriramdayal)
 
 </div>
