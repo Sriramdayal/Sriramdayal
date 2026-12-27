@@ -2,7 +2,7 @@
 
 # 👋 Hi, I'm Sriram Dayal!
 
-**AI Engineer · Computer Vision · NLP · LLM Fine-tuning**
+**ML Engineer · Computer Vision · NLP · LLM Fine-tuning**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ramachandradayalk/)
 [![GitHub followers](https://img.shields.io/github/followers/Sriramdayal?label=Follow&style=social)](https://github.com/Sriramdayal)
@@ -13,7 +13,7 @@
 
 ## 🧑‍💻 About Me
 
-I'm an **AI/ML Engineer** passionate about pushing the boundaries of language models, computer vision, and production-grade AI systems. I work at the intersection of **LLM fine-tuning**, **deep learning**, and **real-world deployment** — building systems that don't just benchmark well, but actually work.
+I'm an **ML Engineer** passionate about pushing the boundaries of language models, computer vision, and production-grade AI systems. I work at the intersection of **LLM fine-tuning**, **deep learning**, and **real-world deployment** — building systems that don't just benchmark well, but actually work.
 
 - 🔭 Currently building: **LLM fine-tuning pipelines** with Unsloth & LoRA/QLoRA
 - 🌱 Deepening expertise in: **Model Optimization, Quantization, and Edge Deployment**
